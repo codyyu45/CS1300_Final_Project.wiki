@@ -76,9 +76,7 @@ After taking user's feedback into consideration, Marley created a new sitemap fo
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11726941/fc056b72-9f4e-11e5-8492-491450a188ce.png)
 
-We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse. We streamlined and simplified the event reservation process with our site design.
-
-We designed our product to be simple and streamlined for the user, looking at other academic pages for inspiration and understanding of what a well designed academia-targeted webpage might look like (for example, www.yale.edu).
+We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse. We streamlined and simplified the event reservation process with our site design and looked at other academic pages for inspiration and understanding of what a well designed academia-targeted webpage might look like (for example, www.yale.edu).
 
 After deciding on what we wanted to include in our application and what aspects we wanted to focus on, we began making wireframes such as:
 
