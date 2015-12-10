@@ -18,6 +18,8 @@ Screen N:
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
 
+https://www.youtube.com/watch?v=pGAUEkgDyqs
+
 Taking the feedback we received via our google survey, we iterated and came up with the following pages:
 
 Screen 1:
