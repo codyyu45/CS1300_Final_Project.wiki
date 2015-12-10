@@ -6,7 +6,7 @@ A CS1300 Final Project by Arjun Narayen, Marley Rafson, and Cody Yu
 Reserver is a web application which makes it easy to book spaces for any kind of academic event. See "Visual Representations" section for a description of each screen.
 
 ## Reasoning
-We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below (again, via screenshots):
+We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below:
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11704769/bb5974d8-9eb8-11e5-93d6-eafcfaec6b82.png)
 ![image](https://cloud.githubusercontent.com/assets/11489442/11704783/de264982-9eb8-11e5-838a-f08349b3a6a5.png)
