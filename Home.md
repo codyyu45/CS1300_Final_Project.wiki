@@ -83,7 +83,7 @@ Screen 3: Search for locations by name, capacity, or other features to compare t
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706129/ee3fb4b0-9ec3-11e5-8380-cfa8e0893efb.png)
 
-Screen 4:
+Screen 4: View your upcoming events via the calendar and side panel
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706038/339cc1f2-9ec3-11e5-88f5-1a37a9a3f97b.png)
 
