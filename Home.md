@@ -12,8 +12,11 @@ Screen 2:
 Screen N:
 
 ## Reasoning
+We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below (again, via screenshots):
 
+<LINK>
 
+We then used the results of this survey to create two personas.
 
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
