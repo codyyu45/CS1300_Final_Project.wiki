@@ -8,7 +8,9 @@ Reserver is a web application which makes it easy to book spaces for any kind of
 ## Reasoning
 We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below (again, via screenshots):
 
-https://github.com/codyyu45/CS1300_Final_Project/issues/2
+![image](https://cloud.githubusercontent.com/assets/11489442/11704769/bb5974d8-9eb8-11e5-93d6-eafcfaec6b82.png)
+![image](https://cloud.githubusercontent.com/assets/11489442/11704783/de264982-9eb8-11e5-838a-f08349b3a6a5.png)
+![image](https://cloud.githubusercontent.com/assets/11489442/11704731/474d26b6-9eb8-11e5-9118-d72f5c2cb628.png)
 
 We then used the results of this survey to create two personas:
 
