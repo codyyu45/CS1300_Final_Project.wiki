@@ -68,14 +68,12 @@ After the user study, we decided to take the broad event creation application id
 
 A big design decision was whether or not to make our browse functionality. In theory, you could look for locations and see their available times through the event creation workflow. However, the browse page allows you to conveniently search for and compare multiple locations. Our second persona, Routine Ryan, would probably just find a room that meets the requirements and be done with it, but our first persona, Meticulous Mary, would definitely take more time to compare different options and make a better-informed decision because she has a longer timeline and wants to do a great job with the event. To satisfy the needs of both these personas, we allow users like Routine Ryan to just go straight to "My Events" to book a location without looking around at other options, and allow users like Meticulous Mary to go to "Browse" first and make a well-informed decision about her event's venue before creating her event.
 
-From the  that we received
-
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
 
 https://www.youtube.com/watch?v=pGAUEkgDyqs
 
-Taking the feedback we received via our google survey, we iterated and came up with the following pages:
+We boiled down the ([stranger feedback](https://github.com/codyyu45/CS1300_Final_Project/issues/1)) that we received to two main problems. The first was that there wasn't a help button so if users got stuck, they couldn't find instructions, and the second was an inability to share events with other people. We took the version we presented on 12/08 and iterated on it to include a help button on the "Browse" and "My Events" pages, as well as a "Share" button on the event details page. The most recent version of our interface can be found below:
 
 Screen 1: Login by entering your username and password.
 
