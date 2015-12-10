@@ -3,13 +3,7 @@
 A CS1300 Final Project by Arjun Narayen, Marley Rafson, and Cody Yu
 
 ## Description
-Reserver is a web application which makes it easy to book spaces for any kind of academic event.
-
-Screen 1:
-
-Screen 2:
-
-Screen N:
+Reserver is a web application which makes it easy to book spaces for any kind of academic event. See "Visual Representations" section for a description of each screen.
 
 ## Reasoning
 We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below (again, via screenshots):
