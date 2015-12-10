@@ -75,7 +75,7 @@ Screen 1: Login by entering your username and password
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706020/017045d2-9ec3-11e5-93f6-717867d26515.png)
 
-Screen 2:
+Screen 2: Hover over the top right icon to view whose profile this is or to logout
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706028/1b187db0-9ec3-11e5-94f3-634f3b6a90cb.png)
 
