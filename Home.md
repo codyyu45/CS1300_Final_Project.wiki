@@ -87,7 +87,7 @@ Screen 4: View your upcoming events via the calendar and side panel.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706038/339cc1f2-9ec3-11e5-88f5-1a37a9a3f97b.png)
 
-Screen 5: When you make new events, filled out fields will automatically be reflected in the other fields such that only compatible availabilities are displayed.
+Screen 5: When you make new events, filled out fields will automatically be reflected such that other fields only display compatible availabilities.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706044/42402bb8-9ec3-11e5-8952-526554c07356.png)
 
