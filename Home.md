@@ -31,12 +31,12 @@ Persona 1:
 
 	Says:
 	1. Hey guys, what do you think of this idea?
-	2. Are we show we want to go with fried appetizers?
+	2. Are we sure we want to go with fried appetizers?
 	3. I can’t wait for the event!
 
 	Does:
 	1. Calls vendors unhurriedly.
-	2. Takes frequent breaks from planning to socialize.
+	2. Takes frequent breaks from planning to socialize with friends.
 	3. Makes many revisions to the event’s description.
 
 Persona 2:
@@ -52,7 +52,7 @@ Persona 2:
 	Feels:
 	1. Frustrated when he can’t finish organizing the event due to slow request approval for 		the space/facility or inefficiencies from food vendors.
 	2. Rushed because he’s given short notice.
-	3. Disinterested because he makes these scheduling so often and it’s part of his job. 
+	3. Disinterested because he makes these events so often and it’s part of his job. 
 
 	Says:
 	1. Hey Kabob, can you call me back as soon as possible?
