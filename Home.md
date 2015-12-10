@@ -68,15 +68,15 @@ After the user study, we decided to take the broad event creation application id
 
 A big design decision was whether or not to make our browse functionality. In theory, you could look for locations and see their available times through the event creation workflow. However, the browse page allows you to conveniently search for and compare multiple locations. Our second persona, Routine Ryan, would probably just find a room that meets the requirements and be done with it, but our first persona, Meticulous Mary, would definitely take more time to compare different options and make a better-informed decision because she has a longer timeline and wants to do a great job with the event. To satisfy the needs of both these personas, we allow users like Routine Ryan to just go straight to "My Events" to book a location without looking around at other options, and allow users like Meticulous Mary to go to "Browse" first and make a well-informed decision about her event's venue before creating her event.
 
-In addition to creating personas, we looked at the feedback one of our group members got from their Sitemap assignment in which they examined Brown's website, 25live:
+In addition to creating personas, we looked at the feedback one of our group members got from their Sitemap assignment in which they examined Brown's website, 25live. After taking user's feedback into consideration, Marley created a new sitemap for 25live that consolidated much of its functionality into a fewer number of pages: 
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11726928/ee6cc780-9f4e-11e5-86d2-003b17dfe4a3.png)
 
-After taking user's feedback into consideration, Marley created a new sitemap for 25live that consolidated much of its functionality into a fewer number of pages. 
+We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse:
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11726941/fc056b72-9f4e-11e5-8492-491450a188ce.png)
 
-We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse. We streamlined and simplified the event reservation process with our site design and looked at other academic pages for inspiration and understanding of what a well designed academia-targeted webpage might look like (for example, www.yale.edu).
+We streamlined and simplified the event reservation process with our site design and looked at other academic pages for inspiration and understanding of what a well designed academia-targeted webpage might look like (for example, www.yale.edu).
 
 After deciding on what we wanted to include in our application and what aspects we wanted to focus on, we began making wireframes such as:
 
@@ -87,7 +87,7 @@ After deciding on what we wanted to include in our application and what aspects 
 As we built out our wireframes into high fidelity prototypes, we realized some design flaws of our site and amended them. We also thought about the topics in _The Vignelli Canon_, choosing colors that seemed trust worthy and reliable (which is how we focused on a blue/green color scheme), choosing a seriffed font because we found that it was very common amongst academic sites, and employing white space to induce a low-stress experience.
 
 ## Visual Representations
-The following youtube video shows what our interface looked like when we presented on 12/08.
+The following youtube video shows what our interface looked like when we presented on 12/08 and is what we shared in our reddit post.
 
 https://www.youtube.com/watch?v=pGAUEkgDyqs
 
