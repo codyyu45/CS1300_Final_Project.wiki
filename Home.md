@@ -95,6 +95,6 @@ Screen 6: After the fields have been filled out, clicking submit will create the
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706048/522b14ac-9ec3-11e5-8996-4439b8426ec3.png)
 
-Screen 7: 
+Screen 7: From the event details page, you may delete, edit, or share the event.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
