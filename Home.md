@@ -91,6 +91,10 @@ The following youtube video shows what our interface looked like when we present
 
 https://www.youtube.com/watch?v=pGAUEkgDyqs
 
+------
+
+# Iterating on Feedback
+
 We boiled down the [stranger feedback](https://github.com/codyyu45/CS1300_Final_Project/issues/1) that we received to two main points. The first was that there wasn't a help button to give struggling users more detailed instructions, and the second was an inability to share events with other people. We took the version we presented on 12/08 and iterated on it to include a help button on the "Browse" and "My Events" pages, as well as a "Share" button on the event details page. The most recent version of our interface can be found below:
 
 Screen 1: Login by entering your username and password.
