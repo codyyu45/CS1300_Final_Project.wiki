@@ -72,9 +72,23 @@ In addition to creating personas, we looked at the feedback one of our group mem
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11726928/ee6cc780-9f4e-11e5-86d2-003b17dfe4a3.png)
 
-After taking user's feedback into consideration, Marley created a new sitemap for 25live that consolidated much of its functionality into a fewer number of pages. We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse. We streamlined and simplified the event reservation process with our site design:
+After taking user's feedback into consideration, Marley created a new sitemap for 25live that consolidated much of its functionality into a fewer number of pages. 
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11726941/fc056b72-9f4e-11e5-8492-491450a188ce.png)
+
+We informed our design decision by the general user flow she identified, but then took it a step further and identified that the most important pieces of functionality were Your Events, Create, and Browse. We streamlined and simplified the event reservation process with our site design.
+
+We designed our product to be simple and streamlined for the user, looking at other academic pages for inspiration and understanding of what a well designed academia-targeted webpage might look like (for example, www.yale.edu).
+
+After deciding on what we wanted to include in our application and what aspects we wanted to focus on, we began making wireframes such as:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11727318/3cd80202-9f51-11e5-8262-1e28c834a97c.png)
+![image](https://cloud.githubusercontent.com/assets/11489442/11727321/3f0efd96-9f51-11e5-820c-5d921481158c.png)
+![image](https://cloud.githubusercontent.com/assets/11489442/11727323/420f0c34-9f51-11e5-9d97-9eecb309fe17.png)
+
+As we built out our wireframes into high fidelity prototypes, we realized some design flaws of our site, which were amended.
+
+After our thorough mockup process, we thought about the topics in _The Vignelli Canon_, choosing colors that seemed trust worthy and reliable (which is how we focused on a blue/green color scheme), choosing a seriffed font because we found that it was very common amongst academic sites, and employing white space to induce a low-stress experience.
 
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
