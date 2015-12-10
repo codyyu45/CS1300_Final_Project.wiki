@@ -80,8 +80,8 @@ We streamlined and simplified the event reservation process with our site design
 
 After deciding on what we wanted to include in our application and what aspects we wanted to focus on, we began making wireframes such as:
 
+<img src="https://cloud.githubusercontent.com/assets/11489442/11727321/3f0efd96-9f51-11e5-820c-5d921481158c.png" height="50%" width="50%">
 <img src="https://cloud.githubusercontent.com/assets/11489442/11727318/3cd80202-9f51-11e5-8262-1e28c834a97c.png" height="40%" width="40%">
-<img src="https://cloud.githubusercontent.com/assets/11489442/11727321/3f0efd96-9f51-11e5-820c-5d921481158c.png" height="40%" width="40%">
 ![image](https://cloud.githubusercontent.com/assets/11489442/11727323/420f0c34-9f51-11e5-9d97-9eecb309fe17.png)
 
 As we built out our wireframes into high fidelity prototypes, we realized some design flaws of our site and amended them. We also thought about the topics in _The Vignelli Canon_, choosing colors that seemed trust worthy and reliable (which is how we focused on a blue/green color scheme), choosing a seriffed font because we found that it was very common amongst academic sites, and employing white space to induce a low-stress experience.
