@@ -71,7 +71,7 @@ https://www.youtube.com/watch?v=pGAUEkgDyqs
 
 Taking the feedback we received via our google survey, we iterated and came up with the following pages:
 
-Screen 1:
+Screen 1: Login by entering your username and password
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706020/017045d2-9ec3-11e5-93f6-717867d26515.png)
 
