@@ -1,0 +1,1 @@
+Reserver is a web application which makes it easy to book spaces for any kind of academic event.
