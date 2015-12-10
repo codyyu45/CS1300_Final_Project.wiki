@@ -64,7 +64,7 @@ Persona 2:
 	2. Starts preparations immediately after given task.
 	3. Shows little interest/enjoyment while organizing the events.
 
-After the user study, we decided to focus our efforts on simplifying the process of booking a room for a specific date and time.
+After the user study, we decided to take the broad event creation application idea and focus on the process of booking the event's location for a specific date and time. Our reasoning for this was that the only three tasks that 100% of users said they performed when creating an event were creating the event name, reserving a location, and specifying a date and time.
 
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
