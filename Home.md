@@ -86,9 +86,7 @@ After deciding on what we wanted to include in our application and what aspects 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11727321/3f0efd96-9f51-11e5-820c-5d921481158c.png)
 ![image](https://cloud.githubusercontent.com/assets/11489442/11727323/420f0c34-9f51-11e5-9d97-9eecb309fe17.png)
 
-As we built out our wireframes into high fidelity prototypes, we realized some design flaws of our site, which were amended.
-
-After our thorough mockup process, we thought about the topics in _The Vignelli Canon_, choosing colors that seemed trust worthy and reliable (which is how we focused on a blue/green color scheme), choosing a seriffed font because we found that it was very common amongst academic sites, and employing white space to induce a low-stress experience.
+As we built out our wireframes into high fidelity prototypes, we realized some design flaws of our site and amended them. We also thought about the topics in _The Vignelli Canon_, choosing colors that seemed trust worthy and reliable (which is how we focused on a blue/green color scheme), choosing a seriffed font because we found that it was very common amongst academic sites, and employing white space to induce a low-stress experience.
 
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
