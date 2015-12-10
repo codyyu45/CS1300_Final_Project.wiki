@@ -16,7 +16,57 @@ We began by sending out a survey asking people questions about their needs, thou
 
 https://github.com/codyyu45/CS1300_Final_Project/issues/2
 
-We then used the results of this survey to create two personas.
+We then used the results of this survey to create two personas:
+
+Persona 1:
+
+	Name: Meticulous Mary 
+	Observations: Mary is given a couple of months notice to plan the events. She plans the events with a group of other people. She spends hours getting the details right and conferring with the people she’s planning with. Due to amount of time she’s given, she feels relaxed and not rushed by the process.
+		
+	Thinks: 
+	1. I want to do a great job with this event.
+	2. I wonder what my friends would think of this idea. 
+	3. I’m glad we have so much time to plan this.
+
+	Feels:
+	1. Relaxed because of the time they have to plan this event.
+	2. Excited to work with friends on this event.
+	3. Some pressure to make this event great because they’re given so much time.
+
+	Says:
+	1. Hey guys, what do you think of this idea?
+	2. Are we show we want to go with fried appetizers?
+	3. I can’t wait for the event!
+
+	Does:
+	1. Calls vendors unhurriedly.
+	2. Takes frequent breaks from planning to socialize.
+	3. Makes many revisions to the event’s description.
+
+Persona 2:
+
+	Name: Routine Ryan 
+	Observations: A portion of Ryan’s job is scheduling academic events, so it’s become a pretty mundane chore for him that he performs alone. He’s often asked to schedule these events only a couple of days in advance, but is familiar with the process so it usually only takes a couple of minutes to finish the bulk of the arrangements. However, there can be parts of the process that prevent him from being completely done, which sometimes frustrates him as his timeline is short.
+
+	Thinks:
+	1. Man, I really wish Kabob would get their act together.
+	2. I’m so bored.
+	3. I just want to be done organizing this thing. 
+
+	Feels:
+	1. Frustrated when he can’t finish organizing the event due to slow request approval for 		the space/facility or inefficiencies from food vendors.
+	2. Rushed because he’s given short notice.
+	3. Disinterested because he makes these scheduling so often and it’s part of his job. 
+
+	Says:
+	1. Hey Kabob, can you call me back as soon as possible?
+	2. Yes sir, I’ll get right on it.
+	3. Thank goodness that’s done.
+
+	Does:
+	1. Calls vendors aggressively.
+	2. Starts preparations immediately after given task.
+	3. Shows little interest/enjoyment while organizing the events.
 
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
