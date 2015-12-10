@@ -83,7 +83,7 @@ Screen 2: Hover over the top right icon to view whose profile this is or to logo
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706028/1b187db0-9ec3-11e5-94f3-634f3b6a90cb.png)
 
-Screen 3: Search for locations by name, capacity, or other features to compare their availabilities.
+Screen 3: Search for locations by name, capacity, or other features to compare their availabilities. (see 0:21 in youtube video)
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706129/ee3fb4b0-9ec3-11e5-8380-cfa8e0893efb.png)
 
