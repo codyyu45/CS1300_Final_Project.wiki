@@ -97,30 +97,30 @@ https://www.youtube.com/watch?v=pGAUEkgDyqs
 
 We boiled down the [stranger feedback](https://github.com/codyyu45/CS1300_Final_Project/issues/1) that we received to two main points. The first was that there wasn't a help button to give struggling users more detailed instructions, and the second was an inability to share events with other people. We took the version we presented on 12/08 and iterated on it to include a help button on the "Browse" and "My Events" pages, as well as a "Share" button on the event details page. **The most recent version of our interface can be found below:**
 
-Screen 1: Login by entering your username and password.
+_Screen 1_: Login by entering your username and password.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706020/017045d2-9ec3-11e5-93f6-717867d26515.png)
 
-Screen 2: Hover over the top right icon to view whose profile this is or to logout.
+_Screen 2_: Hover over the top right icon to view whose profile this is or to logout.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706028/1b187db0-9ec3-11e5-94f3-634f3b6a90cb.png)
 
-Screen 3: Search for locations by name, capacity, or other features to compare their availabilities. (see 0:21 in youtube video)
+_Screen 3_: Search for locations by name, capacity, or other features to compare their availabilities. (see 0:21 in youtube video)
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706129/ee3fb4b0-9ec3-11e5-8380-cfa8e0893efb.png)
 
-Screen 4: View your upcoming events via the calendar and side panel.
+_Screen 4_: View your upcoming events via the calendar and side panel.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706038/339cc1f2-9ec3-11e5-88f5-1a37a9a3f97b.png)
 
-Screen 5: When making new events, filled out fields will automatically be reflected such that other fields only display compatible availabilities. (see 1:10 in youtube video)
+_Screen 5_: When making new events, filled out fields will automatically be reflected such that other fields only display compatible availabilities. (see 1:10 in youtube video)
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706044/42402bb8-9ec3-11e5-8952-526554c07356.png)
 
-Screen 6: After the fields have been filled out, clicking submit will create the new event.
+_Screen 6_: After the fields have been filled out, clicking submit will create the new event.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706048/522b14ac-9ec3-11e5-8996-4439b8426ec3.png)
 
-Screen 7: From the event details page, you may delete, edit, or share the event.
+_Screen 7_: From the event details page, you may delete, edit, or share the event.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
