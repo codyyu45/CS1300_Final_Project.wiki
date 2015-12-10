@@ -71,30 +71,30 @@ https://www.youtube.com/watch?v=pGAUEkgDyqs
 
 Taking the feedback we received via our google survey, we iterated and came up with the following pages:
 
-Screen 1: Login by entering your username and password
+Screen 1: Login by entering your username and password.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706020/017045d2-9ec3-11e5-93f6-717867d26515.png)
 
-Screen 2: Hover over the top right icon to view whose profile this is or to logout
+Screen 2: Hover over the top right icon to view whose profile this is or to logout.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706028/1b187db0-9ec3-11e5-94f3-634f3b6a90cb.png)
 
-Screen 3: Search for locations by name, capacity, or other features to compare their availabilities
+Screen 3: Search for locations by name, capacity, or other features to compare their availabilities.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706129/ee3fb4b0-9ec3-11e5-8380-cfa8e0893efb.png)
 
-Screen 4: View your upcoming events via the calendar and side panel
+Screen 4: View your upcoming events via the calendar and side panel.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706038/339cc1f2-9ec3-11e5-88f5-1a37a9a3f97b.png)
 
-Screen 5: When you make new events, filled out fields will automatically be reflected in the other fields such that only compatible availabilities are displayed
+Screen 5: When you make new events, filled out fields will automatically be reflected in the other fields such that only compatible availabilities are displayed.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706044/42402bb8-9ec3-11e5-8952-526554c07356.png)
 
-Screen 6:
+Screen 6: After the fields have been filled out, clicking submit will create the new event.
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706048/522b14ac-9ec3-11e5-8996-4439b8426ec3.png)
 
-Screen 7:
+Screen 7: 
 
 ![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
