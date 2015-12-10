@@ -64,6 +64,8 @@ Persona 2:
 	2. Starts preparations immediately after given task.
 	3. Shows little interest/enjoyment while organizing the events.
 
+After the user study, we decided to focus our efforts on simplifying the process of booking a room for a specific date and time.
+
 ## Visual Representations
 The following youtube video shows what our interface looked like when we presented on 12/08.
 
