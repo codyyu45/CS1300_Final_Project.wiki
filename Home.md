@@ -71,9 +71,28 @@ Taking the feedback we received via our google survey, we iterated and came up w
 
 Screen 1:
 
-![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
-
+![image](https://cloud.githubusercontent.com/assets/11489442/11706020/017045d2-9ec3-11e5-93f6-717867d26515.png)
 
 Screen 2:
 
-Screen N:
+![image](https://cloud.githubusercontent.com/assets/11489442/11706028/1b187db0-9ec3-11e5-94f3-634f3b6a90cb.png)
+
+Screen 3:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11706129/ee3fb4b0-9ec3-11e5-8380-cfa8e0893efb.png)
+
+Screen 4:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11706038/339cc1f2-9ec3-11e5-88f5-1a37a9a3f97b.png)
+
+Screen 5:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11706044/42402bb8-9ec3-11e5-8952-526554c07356.png)
+
+Screen 6:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11706048/522b14ac-9ec3-11e5-8996-4439b8426ec3.png)
+
+Screen 7:
+
+![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
