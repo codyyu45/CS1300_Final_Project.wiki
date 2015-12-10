@@ -14,7 +14,7 @@ Screen N:
 ## Reasoning
 We began by sending out a survey asking people questions about their needs, thoughts, and frustrations when planning events. The results can be seen below (again, via screenshots):
 
-<LINK>
+https://github.com/codyyu45/CS1300_Final_Project/issues/2
 
 We then used the results of this survey to create two personas.
 
