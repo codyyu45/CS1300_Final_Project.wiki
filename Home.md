@@ -71,6 +71,9 @@ Taking the feedback we received via our google survey, we iterated and came up w
 
 Screen 1:
 
+![image](https://cloud.githubusercontent.com/assets/11489442/11706072/8d6d3c48-9ec3-11e5-9745-1c40d72678da.png)
+
+
 Screen 2:
 
 Screen N:
